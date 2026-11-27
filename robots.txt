@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /politica-privacidad.html
+Disallow: /terminos-condiciones.html
+
+Sitemap: https://keepupdigital.online/sitemap.xml
